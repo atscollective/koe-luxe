@@ -1,0 +1,11 @@
+ErrorDocument 404 /404.html
+RewriteEngine On
+RewriteRule ^photographer-videographer/?$ /events/ [R=301,L]
+RewriteRule ^maybach-brabus-v-class/?$ /mercedes-benz-maybach-brabus-v-class/ [R=301,L]
+RewriteRule ^mercedes-s-class-s580e/?$ /mercedes-benz-s-class-s580e/ [R=301,L]
+RewriteRule ^test/?$ /booking/ [R=301,L]
+RewriteRule ^terms/?$ /terms-and-conditions/ [R=301,L]
+
+# Spam posts injected into the old WordPress site: tell search engines they are gone.
+# Add each slug from the cleanup list, e.g.
+# RewriteRule ^vavada-online-casino-w-polsce-wersja-mobilna/?$ - [G,L]
